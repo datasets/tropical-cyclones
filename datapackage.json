@@ -229,10 +229,6 @@
               {
                 "field": "basin",
                 "eq": "GLOBAL"
-              },
-              {
-                "field": "season",
-                "lt": 2026
               }
             ]
           },
@@ -246,10 +242,6 @@
               {
                 "field": "basin",
                 "eq": "GLOBAL"
-              },
-              {
-                "field": "season",
-                "lt": 2026
               }
             ]
           },
