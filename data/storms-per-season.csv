@@ -1,326 +1,326 @@
-season,basin,basin_name,storms,hurricanes,major_hurricanes,category_4_5,complete_season
-1980,EP,Eastern North Pacific,15,8,4,1,true
-1980,GLOBAL,Global,72,43,19,6,true
-1980,NA,North Atlantic,11,9,2,1,true
-1980,NI,North Indian,3,0,0,0,true
-1980,SI,South Indian,11,9,4,0,true
-1980,SP,South Pacific,9,3,1,0,true
-1980,WP,Western North Pacific,23,14,8,4,true
-1981,EP,Eastern North Pacific,15,8,1,0,true
-1981,GLOBAL,Global,75,42,15,6,true
-1981,NA,North Atlantic,12,7,3,1,true
-1981,NI,North Indian,3,2,0,0,true
-1981,SI,South Indian,11,5,4,1,true
-1981,SP,South Pacific,6,4,1,0,true
-1981,WP,Western North Pacific,28,16,6,4,true
-1982,EP,Eastern North Pacific,23,12,5,1,true
-1982,GLOBAL,Global,80,45,21,10,true
-1982,NA,North Atlantic,6,2,1,1,true
-1982,NI,North Indian,5,2,1,1,true
-1982,SI,South Indian,14,6,2,1,true
-1982,SP,South Pacific,7,4,0,0,true
-1982,WP,Western North Pacific,25,19,12,6,true
-1983,EP,Eastern North Pacific,22,13,9,6,true
-1983,GLOBAL,Global,74,41,20,11,true
-1983,NA,North Atlantic,4,3,1,0,true
-1983,NI,North Indian,3,0,0,0,true
-1983,SI,South Indian,9,4,0,0,true
-1983,SP,South Pacific,14,10,5,0,true
-1983,WP,Western North Pacific,22,11,5,5,true
-1984,EP,Eastern North Pacific,21,13,7,4,true
-1984,GLOBAL,Global,95,49,21,14,true
-1984,NA,North Atlantic,13,5,1,1,true
-1984,NI,North Indian,4,2,0,0,true
-1984,SI,South Indian,20,10,3,1,true
-1984,SP,South Pacific,10,3,1,1,true
-1984,WP,Western North Pacific,27,16,9,7,true
-1985,EP,Eastern North Pacific,24,14,8,3,true
-1985,GLOBAL,Global,101,52,24,8,true
-1985,NA,North Atlantic,11,7,3,1,true
-1985,NI,North Indian,6,0,0,0,true
-1985,SI,South Indian,20,8,2,1,true
-1985,SP,South Pacific,15,7,5,2,true
-1985,WP,Western North Pacific,25,16,6,1,true
-1986,EP,Eastern North Pacific,17,10,3,3,true
-1986,GLOBAL,Global,84,47,16,8,true
-1986,NA,North Atlantic,6,4,0,0,true
-1986,NI,North Indian,3,0,0,0,true
-1986,SI,South Indian,21,10,5,1,true
-1986,SP,South Pacific,10,5,0,0,true
-1986,WP,Western North Pacific,27,18,8,4,true
-1987,EP,Eastern North Pacific,21,11,6,3,true
-1987,GLOBAL,Global,83,41,18,10,true
-1987,NA,North Atlantic,7,3,1,0,true
-1987,NI,North Indian,8,0,0,0,true
-1987,SI,South Indian,11,3,0,0,true
-1987,SP,South Pacific,14,8,1,0,true
-1987,WP,Western North Pacific,22,16,10,7,true
-1988,EP,Eastern North Pacific,14,7,3,2,true
-1988,GLOBAL,Global,76,37,18,14,true
-1988,NA,North Atlantic,12,6,3,3,true
-1988,NI,North Indian,5,1,1,0,true
-1988,SI,South Indian,13,6,2,2,true
-1988,SP,South Pacific,7,4,2,1,true
-1988,WP,Western North Pacific,25,13,7,6,true
-1989,EP,Eastern North Pacific,18,9,4,2,true
-1989,GLOBAL,Global,89,56,25,17,true
-1989,NA,North Atlantic,11,7,2,2,true
-1989,NI,North Indian,2,0,0,0,true
-1989,SI,South Indian,17,13,6,3,true
-1989,SP,South Pacific,11,6,4,2,true
-1989,WP,Western North Pacific,30,21,9,8,true
-1990,EP,Eastern North Pacific,22,17,7,5,true
-1990,GLOBAL,Global,91,58,21,15,true
-1990,NA,North Atlantic,14,8,1,0,true
-1990,NI,North Indian,2,1,1,1,true
-1990,SI,South Indian,18,9,4,2,true
-1990,SP,South Pacific,6,3,1,1,true
-1990,WP,Western North Pacific,29,20,7,6,true
-1991,EP,Eastern North Pacific,15,11,5,2,true
-1991,GLOBAL,Global,73,44,22,15,true
-1991,NA,North Atlantic,8,4,2,1,true
-1991,NI,North Indian,4,1,1,1,true
-1991,SI,South Indian,13,6,2,1,true
-1991,SP,South Pacific,5,3,1,1,true
-1991,WP,Western North Pacific,28,19,11,9,true
-1992,EP,Eastern North Pacific,31,20,13,9,true
-1992,GLOBAL,Global,104,60,34,27,true
-1992,NA,North Atlantic,7,4,1,1,true
-1992,NI,North Indian,9,1,0,0,true
-1992,SI,South Indian,15,7,7,6,true
-1992,SP,South Pacific,14,9,4,3,true
-1992,WP,Western North Pacific,28,19,9,8,true
-1993,EP,Eastern North Pacific,16,11,9,7,true
-1993,GLOBAL,Global,81,51,26,17,true
-1993,NA,North Atlantic,9,4,1,0,true
-1993,NI,North Indian,1,1,0,0,true
-1993,SI,South Indian,12,6,2,1,true
-1993,SP,South Pacific,14,8,5,3,true
-1993,WP,Western North Pacific,29,21,9,6,true
-1994,EP,Eastern North Pacific,21,10,5,5,true
-1994,GLOBAL,Global,94,51,29,22,true
-1994,NA,North Atlantic,7,3,0,0,true
-1994,NI,North Indian,5,1,1,1,true
-1994,SI,South Indian,22,13,7,3,true
-1994,SP,South Pacific,6,4,4,2,true
-1994,WP,Western North Pacific,33,20,12,11,true
-1995,EP,Eastern North Pacific,11,7,3,3,true
-1995,GLOBAL,Global,78,48,24,15,true
-1995,NA,North Atlantic,19,11,5,3,true
-1995,NI,North Indian,3,2,1,0,true
-1995,SI,South Indian,14,10,7,3,true
-1995,SP,South Pacific,6,3,1,0,true
-1995,WP,Western North Pacific,25,15,7,6,true
-1996,EP,Eastern North Pacific,10,6,3,2,true
-1996,GLOBAL,Global,90,55,27,18,true
-1996,NA,North Atlantic,13,9,6,2,true
-1996,NI,North Indian,8,4,1,1,true
-1996,SI,South Indian,19,13,7,6,true
-1996,SP,South Pacific,8,3,1,0,true
-1996,WP,Western North Pacific,32,20,9,7,true
-1997,EP,Eastern North Pacific,21,11,9,8,true
-1997,GLOBAL,Global,98,58,29,25,true
-1997,NA,North Atlantic,8,3,1,0,true
-1997,NI,North Indian,4,2,1,1,true
-1997,SI,South Indian,19,10,5,4,true
-1997,SP,South Pacific,18,11,3,3,true
-1997,WP,Western North Pacific,28,21,10,9,true
-1998,EP,Eastern North Pacific,13,9,6,3,true
-1998,GLOBAL,Global,88,51,21,13,true
-1998,NA,North Atlantic,14,10,3,2,true
-1998,NI,North Indian,7,4,1,0,true
-1998,SI,South Indian,13,5,2,2,true
-1998,SP,South Pacific,22,13,4,2,true
-1998,WP,Western North Pacific,19,10,5,4,true
-1999,EP,Eastern North Pacific,10,7,2,1,true
-1999,GLOBAL,Global,81,41,21,14,true
-1999,NA,North Atlantic,12,8,5,5,true
-1999,NI,North Indian,5,3,3,2,true
-1999,SI,South Indian,19,9,5,3,true
-1999,SP,South Pacific,13,4,2,2,true
-1999,WP,Western North Pacific,22,10,4,1,true
-2000,EP,Eastern North Pacific,19,6,2,1,true
-2000,GLOBAL,Global,89,47,21,16,true
-2000,NA,North Atlantic,15,8,3,2,true
-2000,NI,North Indian,4,2,0,0,true
-2000,SI,South Indian,17,11,7,7,true
-2000,SP,South Pacific,9,5,1,0,true
-2000,WP,Western North Pacific,25,15,8,6,true
-2001,EP,Eastern North Pacific,16,8,2,2,true
-2001,GLOBAL,Global,84,49,23,10,true
-2001,NA,North Atlantic,15,9,4,2,true
-2001,NI,North Indian,3,1,1,0,true
-2001,SI,South Indian,12,7,3,1,true
-2001,SP,South Pacific,9,4,2,0,true
-2001,WP,Western North Pacific,29,20,11,5,true
-2002,EP,Eastern North Pacific,15,8,6,5,true
-2002,GLOBAL,Global,81,40,27,20,true
-2002,NA,North Atlantic,12,4,2,1,true
-2002,NI,North Indian,5,0,0,0,true
-2002,SI,South Indian,16,10,7,5,true
-2002,SP,South Pacific,9,2,1,0,true
-2002,WP,Western North Pacific,24,16,11,9,true
-2003,EP,Eastern North Pacific,17,7,0,0,true
-2003,GLOBAL,Global,86,49,25,18,true
-2003,NA,North Atlantic,16,7,3,2,true
-2003,NI,North Indian,3,1,0,0,true
-2003,SI,South Indian,18,10,5,3,true
-2003,SP,South Pacific,10,7,6,4,true
-2003,WP,Western North Pacific,22,17,11,9,true
-2004,EP,Eastern North Pacific,12,6,3,2,true
-2004,GLOBAL,Global,85,52,31,23,true
-2004,NA,North Atlantic,15,9,6,4,true
-2004,NI,North Indian,5,2,0,0,true
-2004,SA,South Atlantic,1,1,0,0,true
-2004,SI,South Indian,14,10,5,3,true
-2004,SP,South Pacific,7,4,3,2,true
-2004,WP,Western North Pacific,31,20,14,12,true
-2005,EP,Eastern North Pacific,15,7,2,1,true
-2005,GLOBAL,Global,100,53,28,22,true
-2005,NA,North Atlantic,29,15,7,5,true
-2005,NI,North Indian,6,0,0,0,true
-2005,SI,South Indian,18,7,4,2,true
-2005,SP,South Pacific,8,6,5,5,true
-2005,WP,Western North Pacific,24,18,10,9,true
-2006,EP,Eastern North Pacific,19,11,6,3,true
-2006,GLOBAL,Global,79,40,26,19,true
-2006,NA,North Atlantic,10,5,2,0,true
-2006,NI,North Indian,6,1,1,1,true
-2006,SI,South Indian,15,5,5,4,true
-2006,SP,South Pacific,8,5,2,2,true
-2006,WP,Western North Pacific,21,13,10,9,true
-2007,EP,Eastern North Pacific,12,4,1,1,true
-2007,GLOBAL,Global,78,45,23,18,true
-2007,NA,North Atlantic,16,7,2,2,true
-2007,NI,North Indian,6,3,2,2,true
-2007,SI,South Indian,13,10,7,4,true
-2007,SP,South Pacific,10,5,2,1,true
-2007,WP,Western North Pacific,21,16,9,8,true
-2008,EP,Eastern North Pacific,17,7,2,1,true
-2008,GLOBAL,Global,94,43,24,14,true
-2008,NA,North Atlantic,16,9,5,4,true
-2008,NI,North Indian,6,1,1,1,true
-2008,SI,South Indian,21,10,5,3,true
-2008,SP,South Pacific,7,4,3,0,true
-2008,WP,Western North Pacific,27,12,8,5,true
-2009,EP,Eastern North Pacific,20,8,5,3,true
-2009,GLOBAL,Global,84,35,19,14,true
-2009,NA,North Atlantic,9,3,2,1,true
-2009,NI,North Indian,5,1,0,0,true
-2009,SI,South Indian,18,7,4,2,true
-2009,SP,South Pacific,9,1,1,1,true
-2009,WP,Western North Pacific,23,15,7,7,true
-2010,EP,Eastern North Pacific,8,3,2,1,true
-2010,GLOBAL,Global,71,42,22,16,true
-2010,NA,North Atlantic,18,12,5,4,true
-2010,NI,North Indian,4,3,2,2,true
-2010,SA,South Atlantic,1,0,0,0,true
-2010,SI,South Indian,13,7,4,3,true
-2010,SP,South Pacific,11,8,5,4,true
-2010,WP,Western North Pacific,16,9,4,2,true
-2011,EP,Eastern North Pacific,11,10,6,5,true
-2011,GLOBAL,Global,76,38,21,17,true
-2011,NA,North Atlantic,19,7,4,2,true
-2011,NI,North Indian,6,1,0,0,true
-2011,SA,South Atlantic,1,0,0,0,true
-2011,SI,South Indian,12,5,1,0,true
-2011,SP,South Pacific,9,5,3,3,true
-2011,WP,Western North Pacific,18,10,7,7,true
-2012,EP,Eastern North Pacific,17,10,5,1,true
-2012,GLOBAL,Global,85,45,20,11,true
-2012,NA,North Atlantic,19,10,2,0,true
-2012,NI,North Indian,4,0,0,0,true
-2012,SI,South Indian,16,9,2,2,true
-2012,SP,South Pacific,4,1,1,1,true
-2012,WP,Western North Pacific,25,15,10,7,true
-2013,EP,Eastern North Pacific,20,10,1,0,true
-2013,GLOBAL,Global,91,46,22,14,true
-2013,NA,North Atlantic,14,2,0,0,true
-2013,NI,North Indian,5,3,1,1,true
-2013,SI,South Indian,16,10,6,4,true
-2013,SP,South Pacific,8,5,3,1,true
-2013,WP,Western North Pacific,28,16,11,8,true
-2014,EP,Eastern North Pacific,22,16,9,7,true
-2014,GLOBAL,Global,79,48,29,25,true
-2014,NA,North Atlantic,8,6,2,1,true
-2014,NI,North Indian,5,2,2,2,true
-2014,SI,South Indian,14,8,6,5,true
-2014,SP,South Pacific,10,4,3,3,true
-2014,WP,Western North Pacific,20,12,7,7,true
-2015,EP,Eastern North Pacific,26,17,11,10,true
-2015,GLOBAL,Global,94,55,40,33,true
-2015,NA,North Atlantic,11,4,2,1,true
-2015,NI,North Indian,5,2,2,1,true
-2015,SI,South Indian,16,8,5,4,true
-2015,SP,South Pacific,9,5,4,2,true
-2015,WP,Western North Pacific,27,19,16,15,true
-2016,EP,Eastern North Pacific,22,14,7,6,true
-2016,GLOBAL,Global,87,48,26,22,true
-2016,NA,North Atlantic,15,7,4,2,true
-2016,NI,North Indian,5,1,0,0,true
-2016,SI,South Indian,9,5,3,3,true
-2016,SP,South Pacific,11,5,2,2,true
-2016,WP,Western North Pacific,25,16,10,9,true
-2017,EP,Eastern North Pacific,18,9,4,2,true
-2017,GLOBAL,Global,85,43,20,13,true
-2017,NA,North Atlantic,18,10,6,4,true
-2017,NI,North Indian,4,2,1,0,true
-2017,SI,South Indian,9,4,2,2,true
-2017,SP,South Pacific,10,5,2,2,true
-2017,WP,Western North Pacific,26,13,5,3,true
-2018,EP,Eastern North Pacific,23,13,10,10,true
-2018,GLOBAL,Global,99,56,30,23,true
-2018,NA,North Atlantic,15,8,2,2,true
-2018,NI,North Indian,8,5,2,0,true
-2018,SI,South Indian,13,10,4,2,true
-2018,SP,South Pacific,8,4,3,1,true
-2018,WP,Western North Pacific,32,16,9,8,true
-2019,EP,Eastern North Pacific,20,8,5,4,true
-2019,GLOBAL,Global,100,55,36,26,true
-2019,NA,North Atlantic,18,7,3,2,true
-2019,NI,North Indian,7,5,4,2,true
-2019,SI,South Indian,18,13,11,10,true
-2019,SP,South Pacific,9,4,2,0,true
-2019,WP,Western North Pacific,28,18,11,8,true
-2020,EP,Eastern North Pacific,17,4,3,3,true
-2020,GLOBAL,Global,102,49,25,15,true
-2020,NA,North Atlantic,30,14,7,5,true
-2020,NI,North Indian,5,4,2,1,true
-2020,SI,South Indian,17,9,5,1,true
-2020,SP,South Pacific,10,6,1,1,true
-2020,WP,Western North Pacific,23,12,7,4,true
-2021,EP,Eastern North Pacific,20,8,2,2,true
-2021,GLOBAL,Global,100,40,17,14,true
-2021,NA,North Atlantic,21,7,4,2,true
-2021,NI,North Indian,5,3,1,1,true
-2021,SI,South Indian,18,8,3,2,true
-2021,SP,South Pacific,11,4,2,2,true
-2021,WP,Western North Pacific,25,10,5,5,true
-2022,EP,Eastern North Pacific,17,9,3,3,true
-2022,GLOBAL,Global,88,42,16,12,true
-2022,NA,North Atlantic,14,9,3,2,true
-2022,NI,North Indian,7,1,0,0,true
-2022,SI,South Indian,18,8,5,4,true
-2022,SP,South Pacific,8,2,0,0,true
-2022,WP,Western North Pacific,24,13,5,3,true
-2023,EP,Eastern North Pacific,17,10,8,7,true
-2023,GLOBAL,Global,79,44,29,23,true
-2023,NA,North Atlantic,20,7,3,3,true
-2023,NI,North Indian,8,5,3,1,true
-2023,SI,South Indian,12,7,4,3,true
-2023,SP,South Pacific,7,4,3,2,true
-2023,WP,Western North Pacific,15,11,8,7,true
-2024,EP,Eastern North Pacific,14,5,3,2,true
-2024,GLOBAL,Global,85,45,23,20,true
-2024,NA,North Atlantic,19,11,5,4,true
-2024,NI,North Indian,4,1,0,0,true
-2024,SI,South Indian,16,10,4,4,true
-2024,SP,South Pacific,9,3,2,2,true
-2024,WP,Western North Pacific,23,15,9,8,true
-2025,EP,Eastern North Pacific,20,11,5,3,true
-2025,GLOBAL,Global,99,50,28,21,true
-2025,NA,North Atlantic,13,6,4,4,true
-2025,NI,North Indian,4,1,0,0,true
-2025,SI,South Indian,22,13,10,7,true
-2025,SP,South Pacific,10,3,2,1,true
-2025,WP,Western North Pacific,30,16,7,6,true
+season,basin,basin_name,storms,hurricanes,major_hurricanes,category_4_5
+1980,EP,Eastern North Pacific,15,8,4,1
+1980,GLOBAL,Global,72,43,19,6
+1980,NA,North Atlantic,11,9,2,1
+1980,NI,North Indian,3,0,0,0
+1980,SI,South Indian,11,9,4,0
+1980,SP,South Pacific,9,3,1,0
+1980,WP,Western North Pacific,23,14,8,4
+1981,EP,Eastern North Pacific,15,8,1,0
+1981,GLOBAL,Global,75,42,15,6
+1981,NA,North Atlantic,12,7,3,1
+1981,NI,North Indian,3,2,0,0
+1981,SI,South Indian,11,5,4,1
+1981,SP,South Pacific,6,4,1,0
+1981,WP,Western North Pacific,28,16,6,4
+1982,EP,Eastern North Pacific,23,12,5,1
+1982,GLOBAL,Global,80,45,21,10
+1982,NA,North Atlantic,6,2,1,1
+1982,NI,North Indian,5,2,1,1
+1982,SI,South Indian,14,6,2,1
+1982,SP,South Pacific,7,4,0,0
+1982,WP,Western North Pacific,25,19,12,6
+1983,EP,Eastern North Pacific,22,13,9,6
+1983,GLOBAL,Global,74,41,20,11
+1983,NA,North Atlantic,4,3,1,0
+1983,NI,North Indian,3,0,0,0
+1983,SI,South Indian,9,4,0,0
+1983,SP,South Pacific,14,10,5,0
+1983,WP,Western North Pacific,22,11,5,5
+1984,EP,Eastern North Pacific,21,13,7,4
+1984,GLOBAL,Global,95,49,21,14
+1984,NA,North Atlantic,13,5,1,1
+1984,NI,North Indian,4,2,0,0
+1984,SI,South Indian,20,10,3,1
+1984,SP,South Pacific,10,3,1,1
+1984,WP,Western North Pacific,27,16,9,7
+1985,EP,Eastern North Pacific,24,14,8,3
+1985,GLOBAL,Global,101,52,24,8
+1985,NA,North Atlantic,11,7,3,1
+1985,NI,North Indian,6,0,0,0
+1985,SI,South Indian,20,8,2,1
+1985,SP,South Pacific,15,7,5,2
+1985,WP,Western North Pacific,25,16,6,1
+1986,EP,Eastern North Pacific,17,10,3,3
+1986,GLOBAL,Global,84,47,16,8
+1986,NA,North Atlantic,6,4,0,0
+1986,NI,North Indian,3,0,0,0
+1986,SI,South Indian,21,10,5,1
+1986,SP,South Pacific,10,5,0,0
+1986,WP,Western North Pacific,27,18,8,4
+1987,EP,Eastern North Pacific,21,11,6,3
+1987,GLOBAL,Global,83,41,18,10
+1987,NA,North Atlantic,7,3,1,0
+1987,NI,North Indian,8,0,0,0
+1987,SI,South Indian,11,3,0,0
+1987,SP,South Pacific,14,8,1,0
+1987,WP,Western North Pacific,22,16,10,7
+1988,EP,Eastern North Pacific,14,7,3,2
+1988,GLOBAL,Global,76,37,18,14
+1988,NA,North Atlantic,12,6,3,3
+1988,NI,North Indian,5,1,1,0
+1988,SI,South Indian,13,6,2,2
+1988,SP,South Pacific,7,4,2,1
+1988,WP,Western North Pacific,25,13,7,6
+1989,EP,Eastern North Pacific,18,9,4,2
+1989,GLOBAL,Global,89,56,25,17
+1989,NA,North Atlantic,11,7,2,2
+1989,NI,North Indian,2,0,0,0
+1989,SI,South Indian,17,13,6,3
+1989,SP,South Pacific,11,6,4,2
+1989,WP,Western North Pacific,30,21,9,8
+1990,EP,Eastern North Pacific,22,17,7,5
+1990,GLOBAL,Global,91,58,21,15
+1990,NA,North Atlantic,14,8,1,0
+1990,NI,North Indian,2,1,1,1
+1990,SI,South Indian,18,9,4,2
+1990,SP,South Pacific,6,3,1,1
+1990,WP,Western North Pacific,29,20,7,6
+1991,EP,Eastern North Pacific,15,11,5,2
+1991,GLOBAL,Global,73,44,22,15
+1991,NA,North Atlantic,8,4,2,1
+1991,NI,North Indian,4,1,1,1
+1991,SI,South Indian,13,6,2,1
+1991,SP,South Pacific,5,3,1,1
+1991,WP,Western North Pacific,28,19,11,9
+1992,EP,Eastern North Pacific,31,20,13,9
+1992,GLOBAL,Global,104,60,34,27
+1992,NA,North Atlantic,7,4,1,1
+1992,NI,North Indian,9,1,0,0
+1992,SI,South Indian,15,7,7,6
+1992,SP,South Pacific,14,9,4,3
+1992,WP,Western North Pacific,28,19,9,8
+1993,EP,Eastern North Pacific,16,11,9,7
+1993,GLOBAL,Global,81,51,26,17
+1993,NA,North Atlantic,9,4,1,0
+1993,NI,North Indian,1,1,0,0
+1993,SI,South Indian,12,6,2,1
+1993,SP,South Pacific,14,8,5,3
+1993,WP,Western North Pacific,29,21,9,6
+1994,EP,Eastern North Pacific,21,10,5,5
+1994,GLOBAL,Global,94,51,29,22
+1994,NA,North Atlantic,7,3,0,0
+1994,NI,North Indian,5,1,1,1
+1994,SI,South Indian,22,13,7,3
+1994,SP,South Pacific,6,4,4,2
+1994,WP,Western North Pacific,33,20,12,11
+1995,EP,Eastern North Pacific,11,7,3,3
+1995,GLOBAL,Global,78,48,24,15
+1995,NA,North Atlantic,19,11,5,3
+1995,NI,North Indian,3,2,1,0
+1995,SI,South Indian,14,10,7,3
+1995,SP,South Pacific,6,3,1,0
+1995,WP,Western North Pacific,25,15,7,6
+1996,EP,Eastern North Pacific,10,6,3,2
+1996,GLOBAL,Global,90,55,27,18
+1996,NA,North Atlantic,13,9,6,2
+1996,NI,North Indian,8,4,1,1
+1996,SI,South Indian,19,13,7,6
+1996,SP,South Pacific,8,3,1,0
+1996,WP,Western North Pacific,32,20,9,7
+1997,EP,Eastern North Pacific,21,11,9,8
+1997,GLOBAL,Global,98,58,29,25
+1997,NA,North Atlantic,8,3,1,0
+1997,NI,North Indian,4,2,1,1
+1997,SI,South Indian,19,10,5,4
+1997,SP,South Pacific,18,11,3,3
+1997,WP,Western North Pacific,28,21,10,9
+1998,EP,Eastern North Pacific,13,9,6,3
+1998,GLOBAL,Global,88,51,21,13
+1998,NA,North Atlantic,14,10,3,2
+1998,NI,North Indian,7,4,1,0
+1998,SI,South Indian,13,5,2,2
+1998,SP,South Pacific,22,13,4,2
+1998,WP,Western North Pacific,19,10,5,4
+1999,EP,Eastern North Pacific,10,7,2,1
+1999,GLOBAL,Global,81,41,21,14
+1999,NA,North Atlantic,12,8,5,5
+1999,NI,North Indian,5,3,3,2
+1999,SI,South Indian,19,9,5,3
+1999,SP,South Pacific,13,4,2,2
+1999,WP,Western North Pacific,22,10,4,1
+2000,EP,Eastern North Pacific,19,6,2,1
+2000,GLOBAL,Global,89,47,21,16
+2000,NA,North Atlantic,15,8,3,2
+2000,NI,North Indian,4,2,0,0
+2000,SI,South Indian,17,11,7,7
+2000,SP,South Pacific,9,5,1,0
+2000,WP,Western North Pacific,25,15,8,6
+2001,EP,Eastern North Pacific,16,8,2,2
+2001,GLOBAL,Global,84,49,23,10
+2001,NA,North Atlantic,15,9,4,2
+2001,NI,North Indian,3,1,1,0
+2001,SI,South Indian,12,7,3,1
+2001,SP,South Pacific,9,4,2,0
+2001,WP,Western North Pacific,29,20,11,5
+2002,EP,Eastern North Pacific,15,8,6,5
+2002,GLOBAL,Global,81,40,27,20
+2002,NA,North Atlantic,12,4,2,1
+2002,NI,North Indian,5,0,0,0
+2002,SI,South Indian,16,10,7,5
+2002,SP,South Pacific,9,2,1,0
+2002,WP,Western North Pacific,24,16,11,9
+2003,EP,Eastern North Pacific,17,7,0,0
+2003,GLOBAL,Global,86,49,25,18
+2003,NA,North Atlantic,16,7,3,2
+2003,NI,North Indian,3,1,0,0
+2003,SI,South Indian,18,10,5,3
+2003,SP,South Pacific,10,7,6,4
+2003,WP,Western North Pacific,22,17,11,9
+2004,EP,Eastern North Pacific,12,6,3,2
+2004,GLOBAL,Global,85,52,31,23
+2004,NA,North Atlantic,15,9,6,4
+2004,NI,North Indian,5,2,0,0
+2004,SA,South Atlantic,1,1,0,0
+2004,SI,South Indian,14,10,5,3
+2004,SP,South Pacific,7,4,3,2
+2004,WP,Western North Pacific,31,20,14,12
+2005,EP,Eastern North Pacific,15,7,2,1
+2005,GLOBAL,Global,100,53,28,22
+2005,NA,North Atlantic,29,15,7,5
+2005,NI,North Indian,6,0,0,0
+2005,SI,South Indian,18,7,4,2
+2005,SP,South Pacific,8,6,5,5
+2005,WP,Western North Pacific,24,18,10,9
+2006,EP,Eastern North Pacific,19,11,6,3
+2006,GLOBAL,Global,79,40,26,19
+2006,NA,North Atlantic,10,5,2,0
+2006,NI,North Indian,6,1,1,1
+2006,SI,South Indian,15,5,5,4
+2006,SP,South Pacific,8,5,2,2
+2006,WP,Western North Pacific,21,13,10,9
+2007,EP,Eastern North Pacific,12,4,1,1
+2007,GLOBAL,Global,78,45,23,18
+2007,NA,North Atlantic,16,7,2,2
+2007,NI,North Indian,6,3,2,2
+2007,SI,South Indian,13,10,7,4
+2007,SP,South Pacific,10,5,2,1
+2007,WP,Western North Pacific,21,16,9,8
+2008,EP,Eastern North Pacific,17,7,2,1
+2008,GLOBAL,Global,94,43,24,14
+2008,NA,North Atlantic,16,9,5,4
+2008,NI,North Indian,6,1,1,1
+2008,SI,South Indian,21,10,5,3
+2008,SP,South Pacific,7,4,3,0
+2008,WP,Western North Pacific,27,12,8,5
+2009,EP,Eastern North Pacific,20,8,5,3
+2009,GLOBAL,Global,84,35,19,14
+2009,NA,North Atlantic,9,3,2,1
+2009,NI,North Indian,5,1,0,0
+2009,SI,South Indian,18,7,4,2
+2009,SP,South Pacific,9,1,1,1
+2009,WP,Western North Pacific,23,15,7,7
+2010,EP,Eastern North Pacific,8,3,2,1
+2010,GLOBAL,Global,71,42,22,16
+2010,NA,North Atlantic,18,12,5,4
+2010,NI,North Indian,4,3,2,2
+2010,SA,South Atlantic,1,0,0,0
+2010,SI,South Indian,13,7,4,3
+2010,SP,South Pacific,11,8,5,4
+2010,WP,Western North Pacific,16,9,4,2
+2011,EP,Eastern North Pacific,11,10,6,5
+2011,GLOBAL,Global,76,38,21,17
+2011,NA,North Atlantic,19,7,4,2
+2011,NI,North Indian,6,1,0,0
+2011,SA,South Atlantic,1,0,0,0
+2011,SI,South Indian,12,5,1,0
+2011,SP,South Pacific,9,5,3,3
+2011,WP,Western North Pacific,18,10,7,7
+2012,EP,Eastern North Pacific,17,10,5,1
+2012,GLOBAL,Global,85,45,20,11
+2012,NA,North Atlantic,19,10,2,0
+2012,NI,North Indian,4,0,0,0
+2012,SI,South Indian,16,9,2,2
+2012,SP,South Pacific,4,1,1,1
+2012,WP,Western North Pacific,25,15,10,7
+2013,EP,Eastern North Pacific,20,10,1,0
+2013,GLOBAL,Global,91,46,22,14
+2013,NA,North Atlantic,14,2,0,0
+2013,NI,North Indian,5,3,1,1
+2013,SI,South Indian,16,10,6,4
+2013,SP,South Pacific,8,5,3,1
+2013,WP,Western North Pacific,28,16,11,8
+2014,EP,Eastern North Pacific,22,16,9,7
+2014,GLOBAL,Global,79,48,29,25
+2014,NA,North Atlantic,8,6,2,1
+2014,NI,North Indian,5,2,2,2
+2014,SI,South Indian,14,8,6,5
+2014,SP,South Pacific,10,4,3,3
+2014,WP,Western North Pacific,20,12,7,7
+2015,EP,Eastern North Pacific,26,17,11,10
+2015,GLOBAL,Global,94,55,40,33
+2015,NA,North Atlantic,11,4,2,1
+2015,NI,North Indian,5,2,2,1
+2015,SI,South Indian,16,8,5,4
+2015,SP,South Pacific,9,5,4,2
+2015,WP,Western North Pacific,27,19,16,15
+2016,EP,Eastern North Pacific,22,14,7,6
+2016,GLOBAL,Global,87,48,26,22
+2016,NA,North Atlantic,15,7,4,2
+2016,NI,North Indian,5,1,0,0
+2016,SI,South Indian,9,5,3,3
+2016,SP,South Pacific,11,5,2,2
+2016,WP,Western North Pacific,25,16,10,9
+2017,EP,Eastern North Pacific,18,9,4,2
+2017,GLOBAL,Global,85,43,20,13
+2017,NA,North Atlantic,18,10,6,4
+2017,NI,North Indian,4,2,1,0
+2017,SI,South Indian,9,4,2,2
+2017,SP,South Pacific,10,5,2,2
+2017,WP,Western North Pacific,26,13,5,3
+2018,EP,Eastern North Pacific,23,13,10,10
+2018,GLOBAL,Global,99,56,30,23
+2018,NA,North Atlantic,15,8,2,2
+2018,NI,North Indian,8,5,2,0
+2018,SI,South Indian,13,10,4,2
+2018,SP,South Pacific,8,4,3,1
+2018,WP,Western North Pacific,32,16,9,8
+2019,EP,Eastern North Pacific,20,8,5,4
+2019,GLOBAL,Global,100,55,36,26
+2019,NA,North Atlantic,18,7,3,2
+2019,NI,North Indian,7,5,4,2
+2019,SI,South Indian,18,13,11,10
+2019,SP,South Pacific,9,4,2,0
+2019,WP,Western North Pacific,28,18,11,8
+2020,EP,Eastern North Pacific,17,4,3,3
+2020,GLOBAL,Global,102,49,25,15
+2020,NA,North Atlantic,30,14,7,5
+2020,NI,North Indian,5,4,2,1
+2020,SI,South Indian,17,9,5,1
+2020,SP,South Pacific,10,6,1,1
+2020,WP,Western North Pacific,23,12,7,4
+2021,EP,Eastern North Pacific,20,8,2,2
+2021,GLOBAL,Global,100,40,17,14
+2021,NA,North Atlantic,21,7,4,2
+2021,NI,North Indian,5,3,1,1
+2021,SI,South Indian,18,8,3,2
+2021,SP,South Pacific,11,4,2,2
+2021,WP,Western North Pacific,25,10,5,5
+2022,EP,Eastern North Pacific,17,9,3,3
+2022,GLOBAL,Global,88,42,16,12
+2022,NA,North Atlantic,14,9,3,2
+2022,NI,North Indian,7,1,0,0
+2022,SI,South Indian,18,8,5,4
+2022,SP,South Pacific,8,2,0,0
+2022,WP,Western North Pacific,24,13,5,3
+2023,EP,Eastern North Pacific,17,10,8,7
+2023,GLOBAL,Global,79,44,29,23
+2023,NA,North Atlantic,20,7,3,3
+2023,NI,North Indian,8,5,3,1
+2023,SI,South Indian,12,7,4,3
+2023,SP,South Pacific,7,4,3,2
+2023,WP,Western North Pacific,15,11,8,7
+2024,EP,Eastern North Pacific,14,5,3,2
+2024,GLOBAL,Global,85,45,23,20
+2024,NA,North Atlantic,19,11,5,4
+2024,NI,North Indian,4,1,0,0
+2024,SI,South Indian,16,10,4,4
+2024,SP,South Pacific,9,3,2,2
+2024,WP,Western North Pacific,23,15,9,8
+2025,EP,Eastern North Pacific,20,11,5,3
+2025,GLOBAL,Global,99,50,28,21
+2025,NA,North Atlantic,13,6,4,4
+2025,NI,North Indian,4,1,0,0
+2025,SI,South Indian,22,13,10,7
+2025,SP,South Pacific,10,3,2,1
+2025,WP,Western North Pacific,30,16,7,6

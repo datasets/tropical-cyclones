@@ -49,7 +49,9 @@ with open(RAW, newline="", encoding="utf-8") as f:
         if lf not in ("", " ") and float(lf) == 0:
             s["landfall"] = True
 
+# The latest season is still in progress (its storms exist mostly as provisional tracks): leave it out.
 last_season = max(s["season"] for s in storms.values())
+storms = {k: s for k, s in storms.items() if s["season"] < last_season}
 with open(os.path.join(D, "storms.csv"), "w", newline="") as f:
     w = csv.writer(f, lineterminator="\n")
     w.writerow(["sid", "season", "basin", "basin_name", "name", "start", "end", "peak_wind_kt", "min_pressure_mb", "peak_category", "landfall", "basins_crossed"])
@@ -72,8 +74,7 @@ for s in storms.values():
         c["cat45"] += cat >= 4
 with open(os.path.join(D, "storms-per-season.csv"), "w", newline="") as f:
     w = csv.writer(f, lineterminator="\n")
-    w.writerow(["season", "basin", "basin_name", "storms", "hurricanes", "major_hurricanes", "category_4_5", "complete_season"])
+    w.writerow(["season", "basin", "basin_name", "storms", "hurricanes", "major_hurricanes", "category_4_5"])
     for (season, b), c in sorted(counts.items()):
-        w.writerow([season, b, "Global" if b == "GLOBAL" else BASINS.get(b, b), c["storms"], c["hurricanes"], c["major"], c["cat45"],
-                    "true" if season < last_season else "false"])
-print(len(storms), "storms; last season", last_season)
+        w.writerow([season, b, "Global" if b == "GLOBAL" else BASINS.get(b, b), c["storms"], c["hurricanes"], c["major"], c["cat45"]])
+print(len(storms), "storms; left out season", last_season)

@@ -1,7 +1,7 @@
 {
   "name": "tropical-cyclones",
-  "title": "Global Tropical Cyclones Since 1980 (IBTrACS)",
-  "description": "The world has about 85 to 90 tropical storms a year, little more than in the 1980s, but more of them now reach Category 4 or 5: about 19 a year in 2016-2025 against 10 in the 1980s, though better satellite measurement explains part of that. Every tropical cyclone worldwide since 1980, with its peak wind, lowest pressure and landfall, and storm counts by basin and season, from NOAA's International Best Track Archive (IBTrACS).",
+  "title": "Global Tropical Cyclones, 1980-2025 (IBTrACS)",
+  "description": "The world has about 85 to 90 tropical storms a season, little more than in the 1980s. About 18 a season have reached Category 4 or 5 since the 1990s, against 10 in the 1980s, a step that partly reflects better measurement. Every tropical cyclone worldwide from 1980 to 2025, with its peak wind, lowest pressure and landfall, and storm counts by basin and season, from NOAA's International Best Track Archive (IBTrACS).",
   "status": "enriched",
   "version": "2026.12.0",
   "keywords": [
@@ -97,11 +97,6 @@
             "name": "category_4_5",
             "type": "integer",
             "description": "Storms reaching at least 113 knots (Category 4 or 5)."
-          },
-          {
-            "name": "complete_season",
-            "type": "boolean",
-            "description": "False for the season in progress when the file was retrieved."
           }
         ],
         "primaryKey": [
@@ -168,7 +163,7 @@
           {
             "name": "peak_wind_kt",
             "type": "integer",
-            "description": "Highest 1-minute sustained wind estimated by US agencies (NHC, CPHC or JTWC), knots; blank if none."
+            "description": "Highest 1-minute sustained wind estimated by US agencies (NHC, CPHC or JTWC), knots; blank if no US estimate (such storms are left out of the counts)."
           },
           {
             "name": "min_pressure_mb",
@@ -183,7 +178,7 @@
           {
             "name": "landfall",
             "type": "boolean",
-            "description": "True if the track crosses land at any point (IBTrACS distance-to-land reaches zero)."
+            "description": "True if the track touches land at any point, at any stage including depression and extratropical (IBTrACS distance-to-land reaches zero)."
           },
           {
             "name": "basins_crossed",
@@ -200,8 +195,8 @@
   "views": [
     {
       "name": "storms-and-cat45",
-      "title": "About as many tropical storms as in the 1980s, but more of them reach Category 4 or 5",
-      "description": "Tropical cyclones worldwide each season (grey) and those reaching Category 4 or 5 (dark), 1980 to 2025, on US agencies' wind estimates.",
+      "title": "Storm numbers are steady; Category 4-5 storms stepped up after the 1980s",
+      "description": "Tropical storms worldwide each season (grey) and those reaching Category 4 or 5 (dark), 1980 to 2025, on US agencies' wind estimates.",
       "resourceName": "storms-per-season",
       "specType": "plot",
       "spec": {

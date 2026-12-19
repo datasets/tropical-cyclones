@@ -4855,5 +4855,3 @@ sid,season,basin,basin_name,name,start,end,peak_wind_kt,min_pressure_mb,peak_cat
 2025329N04100,2025,WP,Western North Pacific,SENYAR,2025-11-24,2025-12-01,50,993,0,true,NI WP
 2025331N06082,2025,NI,North Indian,DITWAH,2025-11-26,2025-12-03,40,999,0,true,NI
 2025338N12131,2025,WP,Western North Pacific,UNNAMED,2025-12-04,2025-12-07,,,,true,WP
-2025349S09135,2026,SP,South Pacific,UNNAMED,2025-12-14,2026-01-02,,,,true,SI SP
-2026117S30045,2026,SI,South Indian,JULUKA,2026-04-26,2026-04-28,,,,false,SI
