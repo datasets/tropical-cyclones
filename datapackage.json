@@ -1,0 +1,280 @@
+{
+  "name": "tropical-cyclones",
+  "title": "Global Tropical Cyclones Since 1980 (IBTrACS)",
+  "description": "The world has about 85 to 90 tropical storms a year, little more than in the 1980s, but more of them now reach Category 4 or 5: about 19 a year in 2016-2025 against 10 in the 1980s, though better satellite measurement explains part of that. Every tropical cyclone worldwide since 1980, with its peak wind, lowest pressure and landfall, and storm counts by basin and season, from NOAA's International Best Track Archive (IBTrACS).",
+  "status": "enriched",
+  "version": "2026.12.0",
+  "keywords": [
+    "tropical cyclones by year",
+    "hurricanes typhoons cyclones",
+    "IBTrACS",
+    "category 4 and 5 storms",
+    "global hurricane count",
+    "are hurricanes getting stronger",
+    "strongest tropical cyclones",
+    "storms per basin",
+    "typhoons Western Pacific",
+    "best track data"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "NOAA National Centers for Environmental Information data: a work of the US federal government, public domain in the United States. IBTrACS combines best tracks from forecast agencies worldwide; cite Knapp et al. (2010) and Gahtan et al. (2024), doi:10.25921/82ty-9e16.",
+      "path": "https://www.ncei.noaa.gov/products/international-best-track-archive"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NOAA NCEI, International Best Track Archive for Climate Stewardship (IBTrACS) v04r01, all storms since 1980 (CSV)",
+      "path": "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.since1980.list.v04r01.csv"
+    },
+    {
+      "title": "Gahtan, J., K. R. Knapp, C. J. Schreck, H. J. Diamond, J. P. Kossin, M. C. Kruk (2024), IBTrACS Project, Version 4r01, NOAA NCEI, doi:10.25921/82ty-9e16",
+      "path": "https://doi.org/10.25921/82ty-9e16"
+    },
+    {
+      "title": "Knapp, K. R. et al. (2010), The International Best Track Archive for Climate Stewardship (IBTrACS), BAMS 91, 363-376, doi:10.1175/2009BAMS2755.1",
+      "path": "https://doi.org/10.1175/2009BAMS2755.1"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "resources": [
+    {
+      "name": "storms-per-season",
+      "path": "data/storms-per-season.csv",
+      "title": "Tropical storms and stronger storms per basin and season, and globally",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "season",
+            "type": "year",
+            "description": "Season as IBTrACS assigns it (southern hemisphere seasons are named after the year they end)."
+          },
+          {
+            "name": "basin",
+            "type": "string",
+            "description": "Basin of genesis (NA, EP, WP, NI, SI, SP, SA) or GLOBAL.",
+            "constraints": {
+              "enum": [
+                "NA",
+                "EP",
+                "WP",
+                "NI",
+                "SI",
+                "SP",
+                "SA",
+                "GLOBAL"
+              ]
+            }
+          },
+          {
+            "name": "basin_name",
+            "type": "string",
+            "description": "Basin name."
+          },
+          {
+            "name": "storms",
+            "type": "integer",
+            "description": "Storms reaching at least tropical-storm strength (34 knots, 1-minute sustained wind)."
+          },
+          {
+            "name": "hurricanes",
+            "type": "integer",
+            "description": "Storms reaching at least 64 knots (hurricane, typhoon or severe cyclone; Category 1+)."
+          },
+          {
+            "name": "major_hurricanes",
+            "type": "integer",
+            "description": "Storms reaching at least 96 knots (Category 3+)."
+          },
+          {
+            "name": "category_4_5",
+            "type": "integer",
+            "description": "Storms reaching at least 113 knots (Category 4 or 5)."
+          },
+          {
+            "name": "complete_season",
+            "type": "boolean",
+            "description": "False for the season in progress when the file was retrieved."
+          }
+        ],
+        "primaryKey": [
+          "season",
+          "basin"
+        ]
+      }
+    },
+    {
+      "name": "storms",
+      "path": "data/storms.csv",
+      "title": "Every tropical cyclone since 1980",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "sid",
+            "type": "string",
+            "description": "IBTrACS storm identifier."
+          },
+          {
+            "name": "season",
+            "type": "year",
+            "description": "Season."
+          },
+          {
+            "name": "basin",
+            "type": "string",
+            "description": "Basin where the storm formed.",
+            "constraints": {
+              "enum": [
+                "NA",
+                "EP",
+                "WP",
+                "NI",
+                "SI",
+                "SP",
+                "SA"
+              ]
+            }
+          },
+          {
+            "name": "basin_name",
+            "type": "string",
+            "description": "Basin name."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Storm name (blank if unnamed)."
+          },
+          {
+            "name": "start",
+            "type": "date",
+            "description": "First observation (UTC)."
+          },
+          {
+            "name": "end",
+            "type": "date",
+            "description": "Last observation (UTC)."
+          },
+          {
+            "name": "peak_wind_kt",
+            "type": "integer",
+            "description": "Highest 1-minute sustained wind estimated by US agencies (NHC, CPHC or JTWC), knots; blank if none."
+          },
+          {
+            "name": "min_pressure_mb",
+            "type": "integer",
+            "description": "Lowest central pressure in the US agencies' track, millibars."
+          },
+          {
+            "name": "peak_category",
+            "type": "integer",
+            "description": "Saffir-Simpson category at peak (-1 depression, 0 tropical storm, 1-5)."
+          },
+          {
+            "name": "landfall",
+            "type": "boolean",
+            "description": "True if the track crosses land at any point (IBTrACS distance-to-land reaches zero)."
+          },
+          {
+            "name": "basins_crossed",
+            "type": "string",
+            "description": "Basins the track passes through."
+          }
+        ],
+        "primaryKey": [
+          "sid"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "storms-and-cat45",
+      "title": "About as many tropical storms as in the 1980s, but more of them reach Category 4 or 5",
+      "description": "Tropical cyclones worldwide each season (grey) and those reaching Category 4 or 5 (dark), 1980 to 2025, on US agencies' wind estimates.",
+      "resourceName": "storms-per-season",
+      "specType": "plot",
+      "spec": {
+        "height": 340,
+        "marginLeft": 40,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            120
+          ],
+          "label": "Storms per season"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "season",
+            "y": "storms",
+            "stroke": "#8b929d",
+            "filter": [
+              {
+                "field": "basin",
+                "eq": "GLOBAL"
+              },
+              {
+                "field": "season",
+                "lt": 2026
+              }
+            ]
+          },
+          {
+            "type": "line",
+            "x": "season",
+            "y": "category_4_5",
+            "stroke": "#111827",
+            "tip": true,
+            "filter": [
+              {
+                "field": "basin",
+                "eq": "GLOBAL"
+              },
+              {
+                "field": "season",
+                "lt": 2026
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "season": 1981,
+                "v": 92,
+                "t": "All tropical storms"
+              },
+              {
+                "season": 1981,
+                "v": 25,
+                "t": "Category 4-5"
+              }
+            ],
+            "x": "season",
+            "y": "v",
+            "text": "t",
+            "fontSize": 11,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}
