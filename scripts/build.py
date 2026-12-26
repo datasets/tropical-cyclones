@@ -13,6 +13,12 @@ BASINS = {"NA": "North Atlantic", "EP": "Eastern North Pacific", "WP": "Western 
           "SI": "South Indian", "SP": "South Pacific", "SA": "South Atlantic"}
 
 
+# USA_STATUS codes for stages when the system was not a tropical (or subtropical) cyclone: extratropical, post-tropical,
+# low, wave, disturbance, inland, monsoon depression. Winds in these stages do not count towards peak strength, as in
+# NOAA's own season totals. Blank or unknown (XX) status is kept: it is common outside the Atlantic and eastern Pacific.
+NOT_TROPICAL = {"EX", "ET", "PT", "LO", "WV", "DB", "IN", "MD"}
+
+
 def category(kt):
     """Saffir-Simpson category from 1-minute wind in knots (0 = tropical storm, -1 = depression)."""
     if kt is None:
@@ -41,6 +47,8 @@ with open(RAW, newline="", encoding="utf-8") as f:
         s["end"] = row[ix["ISO_TIME"]]
         s["basins"].add(row[ix["BASIN"]])
         w, p = num(row[ix["USA_WIND"]]), num(row[ix["USA_PRES"]])
+        if row[ix["USA_STATUS"]].strip() in NOT_TROPICAL:
+            w = None
         if w is not None and (s["wind"] is None or w > s["wind"]):
             s["wind"] = w
         if p is not None and (s["pres"] is None or p < s["pres"]):

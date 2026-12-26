@@ -56,8 +56,8 @@ season,basin,basin_name,storms,hurricanes,major_hurricanes,category_4_5
 1987,SP,South Pacific,14,8,1,0
 1987,WP,Western North Pacific,22,16,10,7
 1988,EP,Eastern North Pacific,14,7,3,2
-1988,GLOBAL,Global,76,37,18,14
-1988,NA,North Atlantic,12,6,3,3
+1988,GLOBAL,Global,76,36,18,14
+1988,NA,North Atlantic,12,5,3,3
 1988,NI,North Indian,5,1,1,0
 1988,SI,South Indian,13,6,2,2
 1988,SP,South Pacific,7,4,2,1
@@ -91,8 +91,8 @@ season,basin,basin_name,storms,hurricanes,major_hurricanes,category_4_5
 1992,SP,South Pacific,14,9,4,3
 1992,WP,Western North Pacific,28,19,9,8
 1993,EP,Eastern North Pacific,16,11,9,7
-1993,GLOBAL,Global,81,51,26,17
-1993,NA,North Atlantic,9,4,1,0
+1993,GLOBAL,Global,80,51,26,17
+1993,NA,North Atlantic,8,4,1,0
 1993,NI,North Indian,1,1,0,0
 1993,SI,South Indian,12,6,2,1
 1993,SP,South Pacific,14,8,5,3
@@ -176,8 +176,8 @@ season,basin,basin_name,storms,hurricanes,major_hurricanes,category_4_5
 2004,SP,South Pacific,7,4,3,2
 2004,WP,Western North Pacific,31,20,14,12
 2005,EP,Eastern North Pacific,15,7,2,1
-2005,GLOBAL,Global,100,53,28,22
-2005,NA,North Atlantic,29,15,7,5
+2005,GLOBAL,Global,99,53,28,22
+2005,NA,North Atlantic,28,15,7,5
 2005,NI,North Indian,6,0,0,0
 2005,SI,South Indian,18,7,4,2
 2005,SP,South Pacific,8,6,5,5
@@ -190,15 +190,15 @@ season,basin,basin_name,storms,hurricanes,major_hurricanes,category_4_5
 2006,SP,South Pacific,8,5,2,2
 2006,WP,Western North Pacific,21,13,10,9
 2007,EP,Eastern North Pacific,12,4,1,1
-2007,GLOBAL,Global,78,45,23,18
-2007,NA,North Atlantic,16,7,2,2
+2007,GLOBAL,Global,77,44,23,18
+2007,NA,North Atlantic,15,6,2,2
 2007,NI,North Indian,6,3,2,2
 2007,SI,South Indian,13,10,7,4
 2007,SP,South Pacific,10,5,2,1
 2007,WP,Western North Pacific,21,16,9,8
 2008,EP,Eastern North Pacific,17,7,2,1
-2008,GLOBAL,Global,94,43,24,14
-2008,NA,North Atlantic,16,9,5,4
+2008,GLOBAL,Global,94,42,24,14
+2008,NA,North Atlantic,16,8,5,4
 2008,NI,North Indian,6,1,1,1
 2008,SI,South Indian,21,10,5,3
 2008,SP,South Pacific,7,4,3,0
@@ -211,18 +211,16 @@ season,basin,basin_name,storms,hurricanes,major_hurricanes,category_4_5
 2009,SP,South Pacific,9,1,1,1
 2009,WP,Western North Pacific,23,15,7,7
 2010,EP,Eastern North Pacific,8,3,2,1
-2010,GLOBAL,Global,71,42,22,16
+2010,GLOBAL,Global,70,42,22,16
 2010,NA,North Atlantic,18,12,5,4
 2010,NI,North Indian,4,3,2,2
-2010,SA,South Atlantic,1,0,0,0
 2010,SI,South Indian,13,7,4,3
 2010,SP,South Pacific,11,8,5,4
 2010,WP,Western North Pacific,16,9,4,2
 2011,EP,Eastern North Pacific,11,10,6,5
-2011,GLOBAL,Global,76,38,21,17
+2011,GLOBAL,Global,75,38,21,17
 2011,NA,North Atlantic,19,7,4,2
 2011,NI,North Indian,6,1,0,0
-2011,SA,South Atlantic,1,0,0,0
 2011,SI,South Indian,12,5,1,0
 2011,SP,South Pacific,9,5,3,3
 2011,WP,Western North Pacific,18,10,7,7
@@ -248,12 +246,12 @@ season,basin,basin_name,storms,hurricanes,major_hurricanes,category_4_5
 2014,SP,South Pacific,10,4,3,3
 2014,WP,Western North Pacific,20,12,7,7
 2015,EP,Eastern North Pacific,26,17,11,10
-2015,GLOBAL,Global,94,55,40,33
+2015,GLOBAL,Global,92,55,40,33
 2015,NA,North Atlantic,11,4,2,1
-2015,NI,North Indian,5,2,2,1
+2015,NI,North Indian,4,2,2,1
 2015,SI,South Indian,16,8,5,4
 2015,SP,South Pacific,9,5,4,2
-2015,WP,Western North Pacific,27,19,16,15
+2015,WP,Western North Pacific,26,19,16,15
 2016,EP,Eastern North Pacific,22,14,7,6
 2016,GLOBAL,Global,87,48,26,22
 2016,NA,North Atlantic,15,7,4,2
@@ -262,8 +260,8 @@ season,basin,basin_name,storms,hurricanes,major_hurricanes,category_4_5
 2016,SP,South Pacific,11,5,2,2
 2016,WP,Western North Pacific,25,16,10,9
 2017,EP,Eastern North Pacific,18,9,4,2
-2017,GLOBAL,Global,85,43,20,13
-2017,NA,North Atlantic,18,10,6,4
+2017,GLOBAL,Global,84,43,20,13
+2017,NA,North Atlantic,17,10,6,4
 2017,NI,North Indian,4,2,1,0
 2017,SI,South Indian,9,4,2,2
 2017,SP,South Pacific,10,5,2,2
@@ -276,8 +274,8 @@ season,basin,basin_name,storms,hurricanes,major_hurricanes,category_4_5
 2018,SP,South Pacific,8,4,3,1
 2018,WP,Western North Pacific,32,16,9,8
 2019,EP,Eastern North Pacific,20,8,5,4
-2019,GLOBAL,Global,100,55,36,26
-2019,NA,North Atlantic,18,7,3,2
+2019,GLOBAL,Global,100,54,36,26
+2019,NA,North Atlantic,18,6,3,2
 2019,NI,North Indian,7,5,4,2
 2019,SI,South Indian,18,13,11,10
 2019,SP,South Pacific,9,4,2,0
@@ -311,15 +309,15 @@ season,basin,basin_name,storms,hurricanes,major_hurricanes,category_4_5
 2023,SP,South Pacific,7,4,3,2
 2023,WP,Western North Pacific,15,11,8,7
 2024,EP,Eastern North Pacific,14,5,3,2
-2024,GLOBAL,Global,85,45,23,20
-2024,NA,North Atlantic,19,11,5,4
+2024,GLOBAL,Global,84,45,23,20
+2024,NA,North Atlantic,18,11,5,4
 2024,NI,North Indian,4,1,0,0
 2024,SI,South Indian,16,10,4,4
 2024,SP,South Pacific,9,3,2,2
 2024,WP,Western North Pacific,23,15,9,8
 2025,EP,Eastern North Pacific,20,11,5,3
-2025,GLOBAL,Global,99,50,28,21
-2025,NA,North Atlantic,13,6,4,4
+2025,GLOBAL,Global,99,49,28,21
+2025,NA,North Atlantic,13,5,4,4
 2025,NI,North Indian,4,1,0,0
 2025,SI,South Indian,22,13,10,7
 2025,SP,South Pacific,10,3,2,1

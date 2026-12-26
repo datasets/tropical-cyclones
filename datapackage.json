@@ -3,7 +3,7 @@
   "title": "Global Tropical Cyclones, 1980-2025 (IBTrACS)",
   "description": "The world has about 85 to 90 tropical storms a season, little more than in the 1980s. About 18 a season have reached Category 4 or 5 since the 1990s, against 10 in the 1980s, a step that partly reflects better measurement. Every tropical cyclone worldwide from 1980 to 2025, with its peak wind, lowest pressure and landfall, and storm counts by basin and season, from NOAA's International Best Track Archive (IBTrACS).",
   "status": "enriched",
-  "version": "2026.12.0",
+  "version": "2026.12.1",
   "keywords": [
     "tropical cyclones by year",
     "hurricanes typhoons cyclones",
@@ -39,7 +39,7 @@
   ],
   "upkeep": {
     "mode": "frozen",
-    "snapshot": "2026-12-19"
+    "snapshot": "2026-12-26"
   },
   "resources": [
     {
@@ -163,7 +163,7 @@
           {
             "name": "peak_wind_kt",
             "type": "integer",
-            "description": "Highest 1-minute sustained wind estimated by US agencies (NHC, CPHC or JTWC), knots; blank if no US estimate (such storms are left out of the counts)."
+            "description": "Highest 1-minute sustained wind while tropical or subtropical, estimated by US agencies (NHC, CPHC or JTWC), knots; blank if no US estimate (such storms are left out of the counts)."
           },
           {
             "name": "min_pressure_mb",
